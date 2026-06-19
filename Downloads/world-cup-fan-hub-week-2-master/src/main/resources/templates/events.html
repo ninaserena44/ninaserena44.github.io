@@ -1,0 +1,26 @@
+<table>
+
+    <tr>
+        <th>Title</th>
+        <th>Venue</th>
+        <th>Date</th>
+        <th>Capacity</th>
+        <th>Match</th>
+    </tr>
+
+    <tr th:each="event : ${events}">
+
+        <td th:text="${event.title}"></td>
+
+        <td th:text="${event.venue}"></td>
+
+        <td th:text="${event.eventTime}"></td>
+
+        <td th:text="${event.capacity}"></td>
+
+        <td th:text="${event.match.homeTeam.name + ' vs ' + event.match.awayTeam.name}">
+        </td>
+
+    </tr>
+
+</table>
